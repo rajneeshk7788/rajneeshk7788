@@ -1,9 +1,9 @@
 - 👋 Hi, I’m Rajneesh Kushwaha
-- 👀 I’m a Full stack web developer.
-- 🌱 I’m currently learning and find Job also...
-- 💞️ I’m looking to collaborate with projects team...
-- 📫 reach me by Linkedin (https://www.linkedin.com/in/rajneesh12/)...
-
+- 💻 Full-stack web developer
+- 🌱 Learning, building, and actively looking for opportunities
+- 🤝 Open to collaboration
+- 🌐 Portfolio: https://your-portfolio-link.com
+- 📫 LinkedIn: https://www.linkedin.com/in/rajneesh12/
 <!---
 - I have done projects use by JavaScript,
 - I know ReactJs as a Frame work for UI,
