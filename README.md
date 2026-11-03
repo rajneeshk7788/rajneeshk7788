@@ -2,7 +2,6 @@
 - 💻 Full-stack web developer
 - 🌱 Learning, building, and actively looking for opportunities
 - 🤝 Open to collaboration
-- 🌐 Portfolio: https://your-portfolio-link.com
 - 📫 LinkedIn: https://www.linkedin.com/in/rajneesh12/
 <!---
 - I have done projects use by JavaScript,
