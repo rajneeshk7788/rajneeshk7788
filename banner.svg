@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Rajneesh Kushwaha, Full Stack Developer">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.line{stroke-dasharray:900;animation:draw 2.4s ease-out both}
+.fill{animation:show 1s 1.6s ease-out both}
+.pulse{transform-origin:900px 96px;animation:pulse 2.4s 2.4s ease-out infinite}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes pulse{from{transform:scale(1);opacity:.7}to{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.line,.fill,.pulse{animation:none}}
+</style>
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4a7" stop-opacity=".32"/><stop offset="1" stop-color="#2dd4a7" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="300" rx="16" fill="#0f2430"/>
+<g stroke="#24414f"><path d="M570 60H950M570 110H950M570 160H950M570 210H950"/></g>
+<path d="M570 188L625 172L680 180L735 138L790 150L845 112L900 96" fill="none" stroke="#f4b860" stroke-width="2" stroke-dasharray="3 7" transform="translate(0 28)"/>
+<path class="fill" d="M570 188L625 172L680 180L735 138L790 150L845 112L900 96V240H570Z" fill="url(#a)"/>
+<path class="line" d="M570 188L625 172L680 180L735 138L790 150L845 112L900 96" fill="none" stroke="#2dd4a7" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="pulse" cx="900" cy="96" r="7" fill="#2dd4a7"/><circle cx="900" cy="96" r="7" fill="#f3f7f5"/>
+<text x="56" y="128" font-size="48" font-weight="700" fill="#f3f7f5">Rajneesh Kushwaha</text>
+<text x="56" y="172" font-size="25" fill="#2dd4a7">Full Stack Developer</text>
+<text x="56" y="214" font-size="20" fill="#b4c8cf">React, Next.js, TypeScript, Node.js</text>
+</svg>
